@@ -43,14 +43,16 @@ import teste.generated.PeriodoXml;
 import teste.generated.PeriodoXmls;
 import teste.webSERvice.SolicitarListaPeriodosResponse;
 
-public class Teste {
+public class Teste 
+{
 
-   public static void main(String[] args) throws ParserConfigurationException, SAXException, IOException, JAXBException {
-
+   public static void main(String[] args) throws ParserConfigurationException, SAXException, IOException, JAXBException 
+   {
        System.out.println(unm2().getPeriodoXml().get(1).getSigla());
    }
 
-   public static PeriodoXmls unm2() throws JAXBException {
+   public static PeriodoXmls unm2() throws JAXBException 
+   {
       JAXBContext jaxbContext = JAXBContext.newInstance(PeriodoXmls.class);
        Unmarshaller unmarshaller = jaxbContext.createUnmarshaller();
 
@@ -58,4 +60,5 @@ public class Teste {
        PeriodoXmls periodo = (PeriodoXmls) unmarshaller.unmarshal(reader);
        return periodo;
    }
+}
 ```

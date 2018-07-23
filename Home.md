@@ -1,10 +1,10 @@
 # Xml to xsd to java
 
 Índice [ocultar] 
-1 Periodos.xml
-2 Converter XML to XSD
-3 Converter XSD to JAVA
-4 teste.java
+1. Periodos.xml
+1. Converter XML to XSD
+1. Converter XSD to JAVA
+1. teste.java
 
 ```xml
 Periodos.xml[editar]

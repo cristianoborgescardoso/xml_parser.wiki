@@ -26,6 +26,7 @@
 $ java -jar trang.jar  Periodos.xml Periodos.xsd
 ```
 ## Converter XSD to JAVA
+O xjc vem junto com o SDK
 ```sh
 $ xjc Periodos.xsd
 ```

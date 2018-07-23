@@ -23,11 +23,11 @@
 ```
 ## Converter XML to XSD
 ```sh
-java -jar trang.jar  Periodos.xml Periodos.xsd
+$ java -jar trang.jar  Periodos.xml Periodos.xsd
 ```
 ## Converter XSD to JAVA
 ```sh
-xjc Periodos.xsd
+$ xjc Periodos.xsd
 ```
 ## teste.java
 ```java

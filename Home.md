@@ -1,13 +1,13 @@
 # Xml to xsd to java
 
-Índice [ocultar] 
+Índice
 1. Periodos.xml
-1. Converter XML to XSD
-1. Converter XSD to JAVA
-1. teste.java
+2. Converter XML to XSD
+3. Converter XSD to JAVA
+4. teste.java
 
+## Periodos.xml
 ```xml
-Periodos.xml[editar]
  <periodoXmls>
    <periodoXml>
      <inicio>2012-02-28T00:00:00-03:00</inicio>
